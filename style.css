@@ -1,0 +1,112 @@
+/* ATELIÊ NOVA — estilos da Landing Page */
+:root {
+  --fundo: #f8f6f1;
+  --branco: #fffefa;
+  --texto: #292820;
+  --suave: #777468;
+  --destaque: #a58b6a;
+  --linha: #e7e2d8;
+  --serifada: "Playfair Display", Georgia, serif;
+  --sem-serifa: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--fundo); color: var(--texto); font-family: var(--sem-serifa); line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.topo { min-height: 82px; padding: 0 7%; display: flex; align-items: center; justify-content: space-between; gap: 28px; background: var(--branco); }
+.logo { font-size: 1.05rem; font-weight: 700; letter-spacing: .13em; white-space: nowrap; }
+.logo span { color: var(--destaque); }
+.menu { display: flex; align-items: center; gap: 38px; }
+.menu a, .redes a { font-size: .82rem; color: var(--suave); transition: color .2s; }
+.menu a:hover, .redes a:hover { color: var(--destaque); }
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: 20px; padding: 13px 22px; font-size: .78rem; font-weight: 600; letter-spacing: .03em; transition: transform .2s, background .2s; }
+.botao:hover { transform: translateY(-2px); }
+.botao-contorno { border: 1px solid var(--linha); }
+.botao-contorno:hover { background: var(--fundo); }
+.botao-escuro { background: var(--texto); color: white; margin-top: 28px; }
+.botao-escuro:hover { background: #514b3f; }
+
+.hero { display: grid; grid-template-columns: .9fr 1.1fr; min-height: 590px; padding: 55px 7% 65px; align-items: center; gap: 7%; }
+.hero-texto { padding: 35px 0; }
+.sobretitulo { color: var(--destaque); font-size: .68rem; font-weight: 700; letter-spacing: .2em; margin-bottom: 17px; }
+h1, h2 { font-family: var(--serifada); font-weight: 500; line-height: 1.08; letter-spacing: -.035em; }
+h1 { font-size: clamp(3.3rem, 6vw, 5.7rem); }
+h1 em, h2 em { color: var(--destaque); font-weight: 500; }
+.hero-descricao { color: var(--suave); max-width: 390px; margin-top: 23px; font-size: .96rem; }
+.hero-imagem { position: relative; height: 470px; overflow: hidden; background: #e7dfd2; }
+.hero-imagem img { object-position: center 38%; }
+.selo { position: absolute; right: 20px; bottom: 20px; background: var(--branco); padding: 14px 18px; font-size: .58rem; letter-spacing: .15em; line-height: 1.5; }
+.selo strong { font-size: .72rem; }
+.faixa { min-height: 65px; background: #eae5db; display: flex; align-items: center; justify-content: center; gap: clamp(15px, 4vw, 55px); padding: 15px 5%; color: #706858; font-size: .66rem; letter-spacing: .16em; font-weight: 600; flex-wrap: wrap; }
+.faixa i { color: var(--destaque); font-style: normal; font-size: .9rem; }
+.secao { padding: 105px 7%; }
+.titulo-secao { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 42px; }
+h2 { font-size: clamp(2.3rem, 4vw, 3.7rem); }
+.apoio-titulo { max-width: 310px; color: var(--suave); font-size: .88rem; }
+.produtos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.produto-foto { height: 390px; position: relative; overflow: hidden; background: #e9e4db; }
+.produto-foto img { transition: transform .5s; }
+.produto:hover img { transform: scale(1.04); }
+.etiqueta { position: absolute; top: 15px; left: 15px; background: var(--branco); padding: 7px 10px; font-size: .57rem; letter-spacing: .12em; }
+.produto-info { display: flex; justify-content: space-between; gap: 10px; padding: 17px 0; }
+.produto-info h3 { font-size: .92rem; font-weight: 600; }
+.produto-info p { color: var(--suave); font-size: .73rem; margin-top: 3px; }
+.produto-info strong { font-size: .82rem; white-space: nowrap; }
+.nota-produtos { color: var(--suave); font-size: .7rem; margin-top: 8px; }
+.sobre { display: grid; grid-template-columns: 1fr 1fr; gap: 9%; align-items: center; background: #eeebe4; }
+.sobre-imagem { height: 500px; overflow: hidden; background: #ded7ca; }
+.sobre-texto { max-width: 480px; }
+.sobre-texto > p:not(.sobretitulo) { color: var(--suave); font-size: .88rem; margin-top: 20px; }
+.link-seta { display: inline-flex; gap: 22px; border-bottom: 1px solid var(--destaque); padding: 8px 0; margin-top: 27px; font-size: .8rem; font-weight: 600; }
+.beneficios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 45px; padding: 75px 10%; text-align: center; }
+.icone { color: var(--destaque); font-size: 1.65rem; }
+.beneficios h3 { font-family: var(--serifada); font-size: 1.25rem; font-weight: 500; margin: 10px 0 6px; }
+.beneficios p { color: var(--suave); font-size: .78rem; max-width: 230px; margin: auto; }
+.chamada { text-align: center; padding: 90px 20px 100px; background: #39372f; color: var(--branco); }
+.chamada .sobretitulo { color: #c6ad8d; }
+.chamada h2 { font-size: clamp(2.8rem, 5vw, 4.5rem); }
+.chamada > p:not(.sobretitulo) { color: #d0cdc5; margin-top: 18px; font-size: .86rem; }
+.botao-claro { background: var(--branco); color: var(--texto); margin-top: 27px; }
+.rodape { padding: 38px 7% 25px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; background: var(--branco); }
+.rodape > p { color: var(--suave); font-size: .75rem; }
+.redes { display: flex; gap: 20px; }
+.rodape small { width: 100%; border-top: 1px solid var(--linha); padding-top: 18px; margin-top: 10px; color: #999487; font-size: .65rem; }
+
+/* TABLETS */
+@media (max-width: 900px) {
+  .topo { padding: 0 5%; }
+  .menu { gap: 18px; }
+  .hero { padding: 45px 5%; gap: 4%; min-height: 500px; }
+  .hero-imagem { height: 400px; }
+  .secao { padding: 80px 5%; }
+  .produto-foto { height: 310px; }
+  .sobre { gap: 6%; }
+  .sobre-imagem { height: 420px; }
+  .beneficios { padding: 65px 5%; gap: 25px; }
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .topo { min-height: auto; padding: 20px 5%; flex-wrap: wrap; }
+  .menu { order: 3; width: 100%; justify-content: space-between; gap: 12px; }
+  .menu a { font-size: .75rem; }
+  .botao-contorno { padding: 9px 13px; font-size: .68rem; }
+  .hero { grid-template-columns: 1fr; padding: 45px 5% 55px; gap: 30px; }
+  .hero-texto { padding: 0; }
+  h1 { font-size: 3.5rem; }
+  .hero-imagem { height: 360px; }
+  .faixa { gap: 12px 18px; font-size: .56rem; }
+  .secao { padding: 68px 5%; }
+  .titulo-secao { display: block; }
+  .apoio-titulo { margin-top: 18px; }
+  .produtos { grid-template-columns: 1fr; gap: 22px; }
+  .produto-foto { height: 390px; }
+  .sobre { grid-template-columns: 1fr; gap: 35px; }
+  .sobre-imagem { height: 350px; }
+  .beneficios { grid-template-columns: 1fr; gap: 35px; padding: 60px 8%; }
+  .chamada { padding: 75px 18px; }
+  .rodape { justify-content: center; text-align: center; flex-direction: column; }
+  .rodape small { margin-top: 5px; }
+}
